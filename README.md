@@ -105,7 +105,9 @@ drawSmiley('happy');
 
 ## OUTPUT
 ![alt text](<../Screenshot 2026-12-05 233541.png>)
+
 ![alt text](<../Screenshot 2026-12-05 233622.png>)
+
 ![alt text](<../Screenshot 2026-12-05 233642.png>)
 
 ## RESULT
