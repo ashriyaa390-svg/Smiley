@@ -104,11 +104,13 @@ drawSmiley('happy');
 
 
 ## OUTPUT
-![alt text](<../Screenshot 2026-12-05 233541.png>)
+<img width="1091" height="557" alt="Screenshot 2026-12-05 233541" src="https://github.com/user-attachments/assets/b78666ab-9f15-4a98-b34a-f09fdfefe60f" />
 
-![alt text](<../Screenshot 2026-12-05 233622.png>)
+<img width="1092" height="552" alt="Screenshot 2026-12-05 233622" src="https://github.com/user-attachments/assets/85a3b8d1-9d52-4b22-8917-51e4dab56f16" />
 
-![alt text](<../Screenshot 2026-12-05 233642.png>)
+
+<img width="1088" height="572" alt="Screenshot 2026-12-05 233642" src="https://github.com/user-attachments/assets/191da46f-a31a-4fa1-bb96-96a7509c007d" />
+
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
